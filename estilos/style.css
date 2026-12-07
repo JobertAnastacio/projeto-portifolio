@@ -56,3 +56,56 @@ nav#menu a:hover{
   color: var(--destaque);
  
 }
+main{
+  display: grid;
+  grid-template-columns: auto 90vw auto;
+  gap: 20px;
+}
+section#ficha{
+  background-color: var(--fundo-card);
+  padding: 20px;
+  border-radius: 8px;
+  grid-column: 2;
+  margin-top: 20px;
+}
+section#ficha img.foto{
+  width: 200px;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid var(--fundo-card);
+  outline: 5px solid var(--destaque);
+  display: block;
+  margin: auto;
+  margin-bottom: 15px;
+}
+section#ficha h1{
+  text-align: center;
+  padding: 15px 0px;
+  font-size: 1.8em;
+  color: var(--destaque);
+}
+section#ficha p{
+  text-align: justify;
+}
+div#social{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.7em;
+  gap: 10px;
+  margin-top: 15px;
+}
+div#social a{
+  color: var(--destaque);
+  padding: 5px;
+  
+}
+div#social a:hover{
+  background-color: var(--destaque);
+  color: var(--fundo-card);
+  padding: 5px;
+  border-radius: 5px;
+  transition: background 0.5s,padding 0.5s,color 0.5s, border-radius 0.5s;
+  
+}
