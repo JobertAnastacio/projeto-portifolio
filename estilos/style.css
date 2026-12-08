@@ -8,6 +8,9 @@
   --destaque-inverso
   --fundo-card
 */
+
+@import url('https://fonts.googleapis.com/css2?family=Solway:wght@300;400;500;700;800&display=swap');
+
 *{
   margin: 0px;
   padding: 0px;
@@ -15,6 +18,7 @@
 }
 
 :root{
+  --font1:'Solway',sans-serif;
   --fundo-principal:#f5f5f5;
   --texto:#222222;
   --texto-inverso:#ffffff;
@@ -277,6 +281,9 @@ footer a:hover{
   section#detalhes{
     grid-column: 3/4;
     margin-top: 20px;
+  }
+  article#video .video-container{
+    max-width: 850px;
   }
   #skill-container{
     grid-template-columns: 1fr 1fr;
