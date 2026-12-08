@@ -22,11 +22,21 @@
   --destaque-inverso:#66bbff;
   --fundo-card:#ffffff;
 }
+
+body.escuro{
+  --fundo-principal: #222222;
+  --texto:#e0e0e0;
+  --texto-inverso:#333333;;
+  --destaque:#eeff00;
+  --destaque-inverso:#9da717;
+  --fundo-card:#444444;
+}
 body{
   font-family: Verdana, Geneva, Tahoma, sans-serif;
   line-height: 1.5em;
   background-color: var(--fundo-principal);
   color: var(--texto);
+  transition: background-color 1s, color 1s;
 }
 header{
   background-color: var(--destaque);
@@ -261,7 +271,8 @@ footer a:hover{
     top: 68px;
   }
   section#ficha p{
-    font-size: 0.8em;
+    font-size: 0.8 em;
+    text-align: justify;
   }
   section#detalhes{
     grid-column: 3/4;
