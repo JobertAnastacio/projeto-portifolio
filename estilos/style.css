@@ -116,6 +116,7 @@ div#social a:hover{
 }
 section#detalhes{
   grid-column: 2;
+
 }
  
 article{
@@ -250,6 +251,22 @@ footer a:hover{
 }
 
 @media screen and (min-width:768px) {
+  main{
+    grid-template-columns: auto 300px 1fr auto;
+  }
+  section#ficha{
+    grid-column: 2/3;
+    height: fit-content;
+    position: sticky;
+    top: 68px;
+  }
+  section#ficha p{
+    font-size: 0.8em;
+  }
+  section#detalhes{
+    grid-column: 3/4;
+    margin-top: 20px;
+  }
   #skill-container{
     grid-template-columns: 1fr 1fr;
   }
